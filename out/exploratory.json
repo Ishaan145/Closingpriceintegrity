@@ -1,0 +1,12 @@
+{
+ "drop_launch_week_3to7Aug": [
+  8.9,
+  0.0552
+ ],
+ "leave_one_post_expiry_out": {
+  "coef_min": 8.79,
+  "coef_max": 12.19,
+  "p_max": 0.0555,
+  "n_dropped_runs": 17
+ }
+}
